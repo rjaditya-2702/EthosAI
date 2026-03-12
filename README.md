@@ -34,32 +34,32 @@ MedScan AI is an end-to-end MLOps platform for medical image analysis and patien
 
 ### Data Pipeline Capabilities
 
-- ✅ **Automated Data Acquisition**: Fetches datasets from Kaggle with date partitioning
-- ✅ **Image Preprocessing**: Standardizes images to 224x224 JPEG format
-- ✅ **Synthetic Metadata Generation**: Creates realistic patient demographics using Faker
-- ✅ **Comprehensive Validation**: Schema validation, drift detection, anomaly detection
-- ✅ **Bias Detection & Mitigation**: Advanced fairness analysis using Fairlearn, SliceFinder, TFMA
-- ✅ **Data Versioning**: DVC integration with GCS for reproducibility
-- ✅ **RAG Knowledge Base**: Medical article scraping, chunking, embedding, and FAISS indexing
-- ✅ **Email Alerts**: Automated notifications for anomalies, drift, and bias
+- **Automated Data Acquisition**: Fetches datasets from Kaggle with date partitioning
+- **Image Preprocessing**: Standardizes images to 224x224 JPEG format
+- **Synthetic Metadata Generation**: Creates realistic patient demographics using Faker
+- **Comprehensive Validation**: Schema validation, drift detection, anomaly detection
+- **Bias Detection & Mitigation**: Advanced fairness analysis using Fairlearn, SliceFinder, TFMA
+- **Data Versioning**: DVC integration with GCS for reproducibility
+- **RAG Knowledge Base**: Medical article scraping, chunking, embedding, and FAISS indexing
+- **Email Alerts**: Automated notifications for anomalies, drift, and bias
 
 ### Model Training & Deployment
 
-- ✅ **Automated Model Training**: Cloud Build pipelines for Vision and RAG models
-- ✅ **Model Selection**: Hyperparameter optimization (Optuna) and multi-architecture comparison
-- ✅ **Model Validation**: Performance threshold checks before deployment
-- ✅ **Bias Detection**: Comprehensive bias checks during model training
-- ✅ **Endpoint Deployment**: Automatic deployment to Cloud Run (both Vision and RAG). Vision models are registered in Vertex AI Model Registry for versioning.
-- ✅ **MLflow Tracking**: Experiment tracking and model versioning
-- ✅ **Email Notifications**: Training completion, validation failures, bias violations
+- **Automated Model Training**: Cloud Build pipelines for Vision and RAG models
+- **Model Selection**: Hyperparameter optimization (Optuna) and multi-architecture comparison
+- **Model Validation**: Performance threshold checks before deployment
+- **Bias Detection**: Comprehensive bias checks during model training
+- **Endpoint Deployment**: Automatic deployment to Cloud Run (both Vision and RAG). Vision models are registered in Vertex AI Model Registry for versioning.
+- **MLflow Tracking**: Experiment tracking and model versioning
+- **Email Notifications**: Training completion, validation failures, bias violations
 
 ### Monitoring & Observability
 
-- ✅ **Real-time Monitoring**: Performance metrics, latency tracking, quality scores
-- ✅ **Automated Retraining**: Intelligent retraining triggers based on performance degradation
-- ✅ **Monitoring Dashboards**: GCP Monitoring dashboards with custom metrics
-- ✅ **Alert Policies**: 11 alert policies for production and quality issues
-- ✅ **Custom Metrics**: 7 log-based metrics for RAG quality tracking
+- **Real-time Monitoring**: Performance metrics, latency tracking, quality scores
+- **Automated Retraining**: Intelligent retraining triggers based on performance degradation
+- **Monitoring Dashboards**: GCP Monitoring dashboards with custom metrics
+- **Alert Policies**: 11 alert policies for production and quality issues
+- **Custom Metrics**: 7 log-based metrics for RAG quality tracking
 
 ---
 
@@ -318,7 +318,7 @@ The project uses **GitHub Actions** for automated CI/CD. All workflows are locat
 - Validates data quality
 - Uploads to GCS
 
-**Status**: ✅ Automated
+**Status**: Automated
 
 #### 2. **RAG Model Training** (`rag-training.yaml`)
 
@@ -334,7 +334,7 @@ The project uses **GitHub Actions** for automated CI/CD. All workflows are locat
 - Selects best model
 - Sends email notifications
 
-**Status**: ✅ Automated
+**Status**: Automated
 
 #### 3. **RAG Complete Setup** (`rag-complete-setup.yaml`)
 
@@ -347,7 +347,7 @@ The project uses **GitHub Actions** for automated CI/CD. All workflows are locat
 - Sets up monitoring infrastructure (dashboard, alerts, metrics)
 - Tests service endpoints
 
-**Status**: ✅ Automated (one-time setup)
+**Status**: Automated (one-time setup)
 
 #### 4. **RAG Deployment** (`rag-deploy.yaml`)
 
@@ -361,7 +361,7 @@ The project uses **GitHub Actions** for automated CI/CD. All workflows are locat
 - Tests health, config, and prediction endpoints
 - Sets IAM permissions
 
-**Status**: ✅ Automated
+**Status**: Automated
 
 #### 5. **RAG Monitoring** (`rag-monitoring.yaml`)
 
@@ -375,7 +375,7 @@ The project uses **GitHub Actions** for automated CI/CD. All workflows are locat
 - Analyzes performance and quality
 - Optionally triggers retraining
 
-**Status**: ✅ Automated (scheduled)
+**Status**:  Automated (scheduled)
 
 #### 6. **RAG Retraining** (`rag-retraining.yaml`)
 
@@ -387,7 +387,7 @@ The project uses **GitHub Actions** for automated CI/CD. All workflows are locat
 - Retrains RAG models
 - Can use existing data or trigger data pipeline first
 
-**Status**: ✅ Automated
+**Status**: Automated
 
 #### 7. **Vision Model Training** (`vision-training.yaml`)
 
@@ -403,7 +403,7 @@ The project uses **GitHub Actions** for automated CI/CD. All workflows are locat
 - Registers models in Vertex AI Model Registry (for versioning)
 - Sends email notifications
 
-**Status**: ✅ Automated
+**Status**:  Automated
 
 #### 8. **Vision Inference Deployment** (`vision-inference-deploy.yaml`)
 
@@ -415,7 +415,7 @@ The project uses **GitHub Actions** for automated CI/CD. All workflows are locat
 - Deploys vision inference API to Cloud Run
 - Tests endpoints
 
-**Status**: ✅ Automated
+**Status**:  Automated
 
 #### 9. **Vision Inference Terraform Setup** (`vision-inference-terraform-setup.yaml`)
 
@@ -426,7 +426,7 @@ The project uses **GitHub Actions** for automated CI/CD. All workflows are locat
 - Sets up infrastructure via Terraform
 - Creates Cloud Run service, Artifact Registry, IAM bindings
 
-**Status**: ⚠️ Manual (one-time setup)
+**Status**:  Manual (one-time setup)
 
 ### Workflow Dependencies
 
@@ -441,9 +441,9 @@ rag-retraining  (auto-triggers)  (auto-triggers)  (scheduled)
 ### Workflow Alerts
 
 All workflows send email notifications for:
-- ✅ **Success**: Training/deployment completed successfully
-- ❌ **Failure**: Pipeline failures, validation errors
-- ⚠️ **Warnings**: Bias violations, performance degradation
+-  **Success**: Training/deployment completed successfully
+-  **Failure**: Pipeline failures, validation errors
+-  **Warnings**: Bias violations, performance degradation
 
 **Email Recipients**: Configured in GitHub Secrets (`SMTP_USER`, `SMTP_PASSWORD`)
 
